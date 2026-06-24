@@ -1,0 +1,122 @@
+{
+  "person": {
+    "name": "Layal Ahmad",
+    "title": "Materials Sciences Engineer"
+  },
+  "contact": {
+    "phone": "+963 952500435",
+    "email": "eng.layalahmed@gmail.com",
+    "location": "Damascus, Syria"
+  },
+  "about": "Materials Science Engineer with over four years of laboratory experience in materials testing, metallographic preparation, microstructure analysis, and technical reporting for titanium and medical alloys. Skilled in ISO/ASTM standards, sample preparation, data review, and coordinating work with engineers, researchers, and students.",
+  "skills": [
+    "Materials Testing",
+    "Metallography",
+    "Mechanical Testing",
+    "Titanium Alloys",
+    "ISO/ASTM Compliance",
+    "Microstructure Analysis",
+    "Sample Preparation",
+    "Technical Reporting",
+    "Quality Control",
+    "Laboratory Supervision"
+  ],
+  "resumePdf": "LayalAhmadResume.pdf",
+  "projects": [
+    {
+      "title": "Alumina (Al₂O₃) Ceramic Processing and Characterization",
+      "description": "Fabrication and mechanical characterization of alumina ceramics to study densification, microstructure, and strength.",
+      "methodology": "Alumina powder was formed into green bodies using powder processing, shaped by uniaxial pressing, sintered in a high-temperature furnace, and evaluated for density, porosity, and flexural strength.",
+      "tools": "Hydraulic press, high-temperature sintering furnace, density and porosity measurement setup, universal mechanical testing machine.",
+      "results": "Observed significant densification after sintering, reduced porosity, increased mechanical strength, and brittle fracture behavior typical of ceramics. Demonstrated strong microstructure dependence of alumina mechanical properties.",
+      "images": [
+        "Alumina ceramics/Alumina density and porosity.png",
+        "Alumina ceramics/Alumina samples.png"
+      ]
+    },
+    {
+      "title": "Aluminum–Titanium Alloys via Powder Metallurgy",
+      "description": "Investigation of Al–Ti alloys produced by powder metallurgy for lightweight, high-performance metallic systems.",
+      "methodology": "Al and Ti powders were accurately weighed and mechanically mixed, compacted under controlled pressure, sintered at elevated temperatures, and then structurally and mechanically evaluated.",
+      "tools": "Powder mixing equipment, uniaxial hydraulic press, high-temperature sintering furnace, mechanical testing instruments.",
+      "results": "Increasing titanium content up to ~20% significantly affected densification and improved mechanical performance under optimized temperature and pressure conditions. Confirmed effective powder metallurgy production of controlled Al–Ti microstructures.",
+      "images": [
+        "Al-Ti Alloys via Powder Metallurgy/Flexural Strength_Powder Metallurgy.png",
+        "Al-Ti Alloys via Powder Metallurgy/Samples_Powder Metallurgy.png"
+      ]
+    },
+    {
+      "title": "Porous Alumina Ceramics Using Sacrificial Phase",
+      "description": "Production of porous alumina ceramics using sunflower seed husk powder as a waste-derived pore former.",
+      "methodology": "Alumina powder was mixed with organic pore-forming material, pressed into green compacts, sintered to burn out the organic phase, and analyzed by XRD, optical microscopy, and flexural testing.",
+      "tools": "Ball mill, sieving system, hydraulic press, high-temperature furnace, optical microscope, XRD system, universal testing machine.",
+      "results": "Achieved porosity between ~22% and 74% depending on pore former content and particle size, with flexural strength varying from ~4 MPa to 186 MPa. Observed a strong inverse relationship between porosity and mechanical strength and confirmed fracture variability with Weibull analysis.",
+      "images": []
+    },
+    {
+      "title": "UV Lithographic Printing on Different Material Surfaces",
+      "description": "Review and analysis of UV printing technology applied to polymers, metals, glass, wood, and textiles.",
+      "methodology": "UV-curable inks were exposed to ultraviolet radiation for rapid polymerization, and printing behavior was studied across various substrates with attention to surface energy, adhesion, and curing efficiency.",
+      "tools": "UV light sources, lithographic and inkjet printing systems, UV-curable polymer inks, surface preparation techniques.",
+      "results": "Demonstrated high-resolution, fast-curing, low-waste manufacturing across multiple substrates. Found that ink adhesion and print quality strongly depend on the substrate material.",
+      "images": []
+    },
+    {
+      "title": "Quantum Dot Solar Cells",
+      "description": "Exploration of quantum dots in photovoltaic devices to improve solar energy conversion through bandgap tuning.",
+      "methodology": "Quantum dot absorption properties were analyzed as tunable nanostructures, focusing on size-dependent bandgap control and its effect on photovoltaic device performance.",
+      "tools": "Nanomaterial synthesis principles, quantum confinement theory, photovoltaic device modeling.",
+      "results": "Showed that quantum dots extend absorption into infrared regions and enable multi-spectral solar harvesting, suggesting potential efficiency improvements over conventional silicon cells.",
+      "images": []
+    },
+    {
+      "title": "Surface-Enhanced Raman Spectroscopy (SERS)",
+      "description": "Investigation of Raman signal enhancement using plasmonic nanostructured metal substrates.",
+      "methodology": "Noble metal nanoparticles were used as plasmonic substrates, and electromagnetic field amplification, hot spots, and localized surface plasmon resonance were evaluated to enhance Raman scattering.",
+      "tools": "Raman spectroscopy system, nanostructured metallic substrates (Ag, Au, Cu), optical measurement techniques.",
+      "results": "Demonstrated very high Raman enhancement factors, enabling detection of low-concentration analytes. Confirmed SERS effectiveness for biomedical and chemical sensing applications.",
+      "images": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Materials Sciences and Engineering",
+      "institution": "Higher Institute for Applied Sciences and Technologies",
+      "year": "10/2016 - 09/2021",
+      "details": "Cumulative Grade Average: 68.8/100. Studied materials synthesis, processing, and characterization across metals, polymers, ceramics, composites, and nanomaterials. Built a practical foundation in mathematics, physics, chemistry, and materials engineering applications. Designed and carried out laboratory experiments, analyzed data, and prepared technical documentation."
+    }
+  ],
+  "experience": [
+    {
+      "role": "Materials Testing and Quality Engineer (Metallurgical Quality)",
+      "company": "Higher Institute for Applied Sciences and Technologies",
+      "period": "09/2021 - Present",
+      "description": "Oversee testing and metallurgical quality control for medical metals, including titanium and titanium alloys.",
+      "bullets": [
+        "Evaluated medical metals, including pure titanium and titanium alloys, using mechanical and metallurgical testing methods.",
+        "Conducted tensile, hardness, impact, and spring tests and checked results against relevant ISO and ASTM requirements.",
+        "Prepared metallographic samples for examination, including cutting, mounting, grinding, polishing, and microscopic review.",
+        "Supported chemical, microscopic, and structural analysis of medical-grade metals to assess suitability for intended use.",
+        "Worked on procedures that connect microhardness readings with broader mechanical specifications and expected material behavior.",
+        "Contributed to uncertainty calculations for hardness and tensile-strength tests, helping improve traceability and confidence in reported results.",
+        "Organized daily laboratory work, including sample preparation, test scheduling, equipment use, documentation, and follow-up on pending results.",
+        "Monitored testing steps to make sure procedures were followed consistently and results were recorded clearly.",
+        "Prepared and reviewed technical reports for supervisors, research teams, and project documentation, with attention to accuracy and clarity.",
+        "Coordinated with engineers, researchers, students, and laboratory staff to solve testing issues and keep research work progressing."
+      ]
+    },
+    {
+      "role": "Freelance Materials Quality Engineer",
+      "company": "Self-Employed / Freelance",
+      "period": "09/2021 - Present",
+      "description": "Supported graduate research work with experimental planning, testing, data analysis, and ISO/ASTM-quality guidance.",
+      "bullets": [
+        "Supported graduate students during research planning, experimental design, testing, data analysis, and final reporting.",
+        "Advised students on materials selection, mechanical test methods, metallographic preparation, and the use of ISO/ASTM references.",
+        "Provided practical guidance on quality control and structural evaluation of metallic materials, especially titanium-based alloys.",
+        "Helped students organize laboratory work, interpret mechanical and microscopic results, and connect findings to research objectives.",
+        "Reviewed project progress with students and provided feedback on methodology, results presentation, and documentation."
+      ]
+    }
+  ]
+}
